@@ -4,12 +4,12 @@
 Welcome to my GitHub profile! 
 
 Full Stack Java Developer with 3+ years of experience designing, developing, testing, and supporting enterprise web
-applications in the healthcare sector. Experienced in building microservices using Java and developing user interfaces
-with JavaScript and React. Skilled in integrating external systems through RESTful APIs, managing relational databases
-such as Oracle SQL and PostgreSQL, and implementing efficient search and indexing capabilities with Elasticsearch.
-Experienced in maintaining high availability in Linux production environments and orchestrating containerized
-deployments using Docker. Leverages Cursor AI in daily development workflows to accelerate development cycles and
-efficiently resolve complex bugs.
+applications in the healthcare sector. Experienced in building scalable backend services using Java and developing
+responsive user interfaces with JavaScript and React. Skilled in integrating external systems through RESTful APIs,
+managing relational databases such as Oracle SQL and PostgreSQL, and implementing efficient search and indexing
+capabilities with Elasticsearch. Experienced in maintaining high availability in Linux production environments and
+orchestrating containerized deployments using Docker. Leverages Cursor AI in daily development workflows to
+accelerate development cycles and efficiently resolve complex bugs.
 
 ---
 
