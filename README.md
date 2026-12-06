@@ -25,13 +25,13 @@ accelerate development cycles and efficiently resolve complex bugs.
 
 | Category | Technologies |
 | :--- | :--- |
-| **Back-End Development** | Java, Spring Boot, Spring MVC, Spring Data, Spring Security, Spring Cloud, Hibernate, JPA, RESTful APIs, Microservices |
+| **Back-End Development** | Java, Spring Boot, Spring MVC, Spring Data, Spring Security, Spring Cloud, Hibernate, JPA, RESTful APIs |
 | **Databases & Search Technologies** | PostgreSQL, Oracle SQL, Elasticsearch |
 | **Front-End Development** | React.js, JavaScript, HTML5, CSS3, Bootstrap |
-| **Test** | JUnit 5 |
-| **Devops & Systems** | Docker, Linux, Apache Tomcat |
+| **Testing** | JUnit 5 |
+| **Devops, CI/CD & Systems** | Docker, Azure, GitHub, GitLab, Jenkins, Linux |
 | **Build & Dependency Management** | Maven, Gradle |
-| **Version Control** | Git |
+| **Application Servers** | Apache Tomcat |
 | **AI Tools** | Cursor, Claude |
 
 ---
