@@ -1,9 +1,9 @@
 # Hi there, I'm ENES RIZA YILMAZ! 👋
-### Full Stack Java Developer
+### Java Full Stack Developer
 
 Welcome to my GitHub profile! 
 
-Full Stack Java Developer with 3+ years of experience designing, developing, testing, and supporting enterprise web
+Java Full Stack Developer with 3+ years of experience designing, developing, testing, and supporting enterprise web
 applications in the healthcare sector. Experienced in building scalable backend services using Java and developing
 responsive user interfaces with JavaScript and React. Skilled in integrating external systems through RESTful APIs,
 managing relational databases such as Oracle SQL and PostgreSQL, and implementing efficient search and indexing
